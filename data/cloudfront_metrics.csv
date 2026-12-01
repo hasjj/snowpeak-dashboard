@@ -1,5 +1,4 @@
 date,explorer_requests,configurator_requests,explorer_users,configurator_users
-2026-08-02,2476,1021,44,18
 2026-08-03,1998,952,33,16
 2026-08-04,1532,166,21,2
 2026-08-05,1659,1,27,1
@@ -119,3 +118,4 @@ date,explorer_requests,configurator_requests,explorer_users,configurator_users
 2026-11-27,1125,782,17,12
 2026-11-28,1126,0,19,0
 2026-11-29,2103,820,31,12
+2026-11-30,1460,757,22,11
